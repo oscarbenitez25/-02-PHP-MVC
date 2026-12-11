@@ -130,10 +130,10 @@ Qualsevol altra ruta, o un `{id}` que no sigui un enter positiu o no existeixi a
 
 ## 🎥 Demostració
 
-Vídeo demostratiu (CRUD, error de validació i pàgina 404): `<ENLLAÇ-AL-VÍDEO>`
+Vídeo demostratiu (CRUD, error de validació i pàgina 404): `https://drive.google.com/file/d/1bV_Y__VPGg-pf_Codi01IIosQkT3rlym/view?usp=sharing`
 
 ---
 
 ## 👤 Autor
 
-**<El teu nom>** · M613 DAW · Curs 2026-2027
+Óscar Benítez Uroz · M613 DAW · Curs 2026-2027
