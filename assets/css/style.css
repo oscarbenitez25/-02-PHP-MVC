@@ -1,0 +1,30 @@
+/* Paleta coherent: blau (principal), verd (crear), groc (editar), vermell (eliminar) */
+:root {
+    --color-principal: #0d6efd;
+}
+
+/* Animació suau d'entrada del contingut */
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Les targetes pugen una mica en passar-hi el ratolí */
+.hover-up {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-up:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Botons amb transició suau */
+.btn {
+    transition: transform 0.15s ease;
+}
+.btn:hover {
+    transform: scale(1.05);
+}
